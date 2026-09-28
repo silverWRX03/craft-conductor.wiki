@@ -2,7 +2,7 @@
 
 **It can:**
 
-- create a Fabric, NeoForge, Forge, Quilt, Paper or plain (vanilla) Minecraft server, with the right Java, mod loader and mods;
+- create a Fabric, NeoForge, Forge, Quilt, Paper, Purpur or plain (vanilla) Minecraft server, with the right Java, mod loader and mods;
 - keep it on the newest Minecraft **once every mod supports it**, making a backup before each update and rolling back by itself if the new version doesn't start;
 - find mods and the mods they need, test a set of mods before you commit to it, and find which mod breaks a server;
 - set up your friends' Minecraft (Minecraft Launcher, Prism Launcher, Modrinth App or CurseForge) with one invite;

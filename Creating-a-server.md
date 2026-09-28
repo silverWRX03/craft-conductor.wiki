@@ -18,7 +18,7 @@ Go to **New server**. One step at a time:
 
 The mods in these run on the server only, so friends join with plain Minecraft. Memory is set for the kind of server, within what this computer has.
 
-**1. Server type.** Fabric, NeoForge, Forge and Quilt run mods; Paper runs plugins (Spigot/Bukkit ones too); Vanilla is plain Minecraft.
+**1. Server type.** Fabric, NeoForge, Forge and Quilt run mods; Paper runs plugins (Spigot/Bukkit ones too); Purpur is Paper with many more gameplay settings and runs the same plugins; Vanilla is plain Minecraft.
 
 **2. Minecraft version.** "Newest version your mods support" is recommended: the server upgrades only once every mod supports the next Minecraft (a "forever server"). Picking a specific version keeps it on that version (mods still update). Tick "Show beta versions" to try snapshots and pre-releases (worlds opened in them can't go back).
 
