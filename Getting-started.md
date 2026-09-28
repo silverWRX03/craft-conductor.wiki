@@ -26,7 +26,7 @@ If closing the tab would lose something that only lives in the page (an upload o
 
 ### The guided setup
 
-The first time you use Craft Conductor, a message asks whether you'd like the **guided setup**: **Guide me**, or **Skip** (it isn't asked again). It's a checklist in a corner of the page, from making your first server to a friend joining it:
+The first time you use Craft Conductor, before you have a server, a message asks whether you'd like the **guided setup**: **Guide me**, or **Skip** (it isn't asked again). Once you have a server it isn't offered. It's a checklist in a corner of the page, from making your first server to a friend joining it:
 
 1. **Make your server**, 2. **Start it**, 3. **Join it yourself**, 4. **Let friends reach it**, 5. **Invite a friend**, 6. **A friend joined**.
 
