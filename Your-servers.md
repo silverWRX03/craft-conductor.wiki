@@ -4,6 +4,8 @@
 
 ![Your servers](images/servers.png)
 
+Under the list: how much memory the running servers are given, out of this computer's. Starting a server that would take more than the computer can spare (keeping 1.5 GB for everything else) asks first, with **Start anyway**: servers that together are given more memory than the computer has slow right down or crash.
+
 ### Modded single-player games
 
 Below the servers, **Modded single-player games** sets up modded Minecraft for playing on your own, and keeps it up to date. Craft Conductor isn't a launcher: the game goes into the one you use (the Minecraft Launcher, Prism Launcher, the Modrinth App or CurseForge).
