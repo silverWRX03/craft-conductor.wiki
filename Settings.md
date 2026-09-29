@@ -6,6 +6,8 @@ The server's version and upgrade choices, memory (with Aikar's flags above 16 GB
 
 ![Web map](images/web-map.png)
 
+**Minecraft version:** **Newest version your mods support** (recommended: it moves up once every mod works on the next one), **Only the newest version** (waits until every mod supports the very newest), or **Stay on this version** (mods still update). **Mod builds to use:** releases only, or betas and alphas too (less stable).
+
 **Limits** (for several servers on one computer), from the next start:
 
 - **CPU cores it may use:** **All** (the default), or a number: the server then only uses that many of the computer's cores, leaving the others for other servers and everything else. Not on Macs (macOS doesn't allow it).
