@@ -7,8 +7,6 @@
 5. Press the button to set it up. Each launcher gets its own copy, in a folder of its own: your other worlds and installations aren't touched. The Modrinth App gets a `.mrpack` to import, and CurseForge a `.zip` (Create Custom Profile → Import).
 6. In your launcher, pick the server's name and press Play. On Minecraft 1.20 and newer it joins straight away; otherwise it's in your multiplayer list.
 
-![Setting up Minecraft for a friend's server](images/friend-setup.png)
-
 **The page says "Paste your invite" or "This invite link isn't complete"?** The app you opened the link in cut it short (the invite is the long part after the `#`). Copy the whole link again (in Discord: right-click it → **Copy Link**) or the invite code, paste it into the box and press **Open invite**.
 
 **Closed Craft Conductor's page by mistake?** Craft Conductor keeps going. Open Craft Conductor again (or press **Open in Craft Conductor** on the invite page) and its page comes back, with the progress or results. While it's setting Minecraft up, your browser asks before closing the tab.
@@ -26,4 +24,4 @@ Craft Conductor never asks for your Microsoft password: your launcher signs you 
 ← [Playing with friends](Playing-with-friends) · [Remote access and phones](Remote-access-and-phones) →
 
 ---
-_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/mcsm/webui/manual.md): change it there, not here._
+_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

@@ -4,8 +4,6 @@ Craft Conductor (Minecraft server manager) sets up a Minecraft server on your ow
 
 This manual is also inside Craft Conductor: open **User manual** (or **Help**) in the control panel. It comes with Craft Conductor, so it always matches the version you have and is updated with it. Craft Conductor is in beta: back up anything you can't afford to lose.
 
-> Craft Conductor was called **mcsm** until version 0.16. Nothing changes for you: the command is still `mcsm`, and your servers, settings (`mcsm.toml`) and backups carry on as they are.
-
 ## Contents
 
 1. [What it can and can't do](What-it-can-and-cant-do)
@@ -28,7 +26,7 @@ This manual is also inside Craft Conductor: open **User manual** (or **Help**) i
 18. [Troubleshooting](Troubleshooting)
 19. [Getting help](Getting-help)
 
-**Power users:** the command line, `mcsm.toml`, running it as a service and more: see [Power users](Power-Users).
+**Power users:** the command line, `craft-conductor.toml`, running it as a service and more: see [Power users](Power-Users).
 
 ---
-_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/mcsm/webui/manual.md): change it there, not here._
+_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

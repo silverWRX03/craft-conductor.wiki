@@ -2,12 +2,10 @@
 
 On the server's **Friends** page, switch on "Make a download for friends". Then:
 
-![The Friends page](images/friends.png)
-
 1. Copy an invite link and send it (by Discord, text or email). There's a **local link** for friends on your Wi-Fi and an **internet link** for everyone else. **Post to Discord** posts it for you.
 2. Your friend clicks it, presses **Download**, and runs the file. Craft Conductor sets up their game (see the next section). Next time, the link opens their Craft Conductor directly.
 
-For power users, **Advanced: invite codes and security** shows the raw invite codes (for `mcsm join <code>`).
+For power users, **Advanced: invite codes and security** shows the raw invite codes (for `craft-conductor join <code>`).
 
 **For friends outside your home:** press **Use my public IP** (or type your address under Craft Conductor settings → Sharing with friends), and forward two TCP ports on your router to this computer: the Minecraft port (25565 for the first server) and the friends' port (8766 unless you changed it).
 
@@ -44,4 +42,4 @@ Friends playing Minecraft on a phone, a tablet, Windows (the Microsoft Store ver
 ← [Settings](Settings) · [Joining a friend's server](Joining-a-friends-server) →
 
 ---
-_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/mcsm/webui/manual.md): change it there, not here._
+_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

@@ -26,7 +26,7 @@
 **Power users**
 
 - [Power users: start here](Power-Users)
-- [Configuration (mcsm.toml)](Configuration)
+- [Configuration (craft-conductor.toml)](Configuration)
 - [Building servers from the command line](Building-Servers-From-The-Command-Line)
 - [Running it forever](Running-It-Forever)
 - [Linux servers without a screen](Linux-Servers-Without-A-Screen)

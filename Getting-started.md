@@ -5,8 +5,6 @@
 3. The control panel opens in your browser. Read and accept the notice (what Craft Conductor does and doesn't do).
 4. Sign in with the password `PASSWORD` (in capitals). Craft Conductor asks you to choose your own right away: a password, or a 4–8 digit PIN. A PIN only works in a browser on the server's own computer. Under the boxes, **Your password needs** lists what it must have and ticks each one off as you type: a password needs 4 or more characters (and can't be `PASSWORD`), a PIN 4 to 8 digits, and both boxes must match. To use Craft Conductor from your phone or another computer, the password must be **strong**: 12 or more characters, with an uppercase letter, a lowercase letter and a special character (like ! ? # %). With remote access on, that's what the list asks for.
 
-![Your servers](images/servers.png)
-
 **On a Mac:** macOS blocks apps from the internet that aren't notarized, so the first time, open **Terminal** and run:
 
 ```sh
@@ -35,4 +33,4 @@ Each step ticks itself as it happens (Craft Conductor sees the server running, w
 ← [What it can and can't do](What-it-can-and-cant-do) · [Creating a server](Creating-a-server) →
 
 ---
-_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/mcsm/webui/manual.md): change it there, not here._
+_This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._
