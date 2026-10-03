@@ -1,5 +1,11 @@
 # Craft Conductor settings
 
+Choose a section from the menu: **Appearance** (Language and Display), **Sounds & notifications** (Sounds, Notifications and Warnings), **Sign-in & security**, **Connections** (Remote access & phones, Phone app, Sharing with friends, CurseForge, Discord and Mod conflicts), or **About & updates**. Switching sections preserves what you typed. Settings that need saving have a Save button.
+
+![Craft Conductor settings](images/craft-conductor-settings.png)
+
+![Display: size, contrast and motion](images/display.png)
+
 - **Sign-in:** change your password or PIN. There's always one.
 - **Remote access & phones:** see above.
 - **Sharing with friends:** the friends' port and your public address, a playit.gg tunnel, and **Router**: open the ports on your router by itself (UPnP).
@@ -19,10 +25,6 @@
 - **About Craft Conductor:** the version, **Check for Craft Conductor updates**, the Craft Conductor folder, the notice and open-source licenses. Craft Conductor also checks by itself: when a new version is out, a message offers to install it (it stops your servers cleanly and restarts).
 - The **Light / Dark** slider switches the whole app between themes and remembers your choice. On desktop it is in the top bar; on phones and tablets it is inside the hamburger navigation menu at the top left. Escape or tapping outside closes the menu.
 - Panels, dialogs, settings, mods, backups and the invite pages share the Industrial Silver, Obsidian and Magma theme, with square edges, raised widgets and a recessed console.
-
-![Craft Conductor settings](images/craft-conductor-settings.png)
-
-![Display: size, contrast and motion](images/display.png)
 
 ### Keyboard and screen readers
 

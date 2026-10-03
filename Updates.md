@@ -1,8 +1,12 @@
 # Updates
 
-Craft Conductor checks for updates by itself and applies them when it's safe:
+**Show why** checks builds for the selected Minecraft version and server type. Green means a release build is available, yellow means only early builds, red means none, and gray means compatibility could not be checked. A failed lookup never means ready. Local JAR files appear as unknown: identify them on **Mods**, or disable them before changing Minecraft versions. Updates to managed mods on the current Minecraft version remain available. Explicitly choosing a Minecraft version still respects the setting to wait for every mod.
 
 ![The Updates page](images/updates.png)
+
+![Release readiness stays green](images/update-readiness.png)
+
+Craft Conductor checks for updates by itself and applies them when it's safe:
 
 - **Mod updates** for your Minecraft version are applied at the next restart.
 - **A new Minecraft version** is only used once every mod supports it. Until then, **Show why** lists every mod in green (ready), yellow (ready, but only with an alpha/beta build) or red (no build yet), and the loader.

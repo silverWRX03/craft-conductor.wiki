@@ -1,6 +1,6 @@
 # Remote access and phones
 
-By default only the server's own computer can open the control panel. **Craft Conductor settings → Remote access & phones** (also a button on the New server page) lets other devices in:
+By default only the server's own computer can open the control panel. **Craft Conductor settings → Connections → Remote access & phones** (also a button on the New server page) lets other devices in:
 
 ![Remote access & phones](images/remote-access.png)
 
@@ -14,13 +14,13 @@ By default only the server's own computer can open the control panel. **Craft Co
 
 ### The phone app
 
-Craft Conductor can live on your phone's home screen like an app, and send **notifications** even when it's closed: when a server crashes or won't start, a friend asks to join, an update is held back, the lag finder finds something, and everything else Craft Conductor would post to Discord. It's set up under **Craft Conductor settings → Phone app**:
+Craft Conductor can live on your phone's home screen like an app, and send **notifications** even when it's closed: when a server crashes or won't start, a friend asks to join, an update is held back, the lag finder finds something, and everything else Craft Conductor would post to Discord. It's set up under **Craft Conductor settings → Connections → Phone app**:
 
 1. **A secure address.** Phones only install web apps and deliver their notifications for a page with a real certificate. The easy way is **Tailscale** (free for personal use): install it on this computer and your phone, signed in to the same account, then press **Check for Tailscale** and **Use Tailscale for the phone app**. The control panel gets an address like `https://your-computer.your-tailnet.ts.net` that only your own devices can reach; it isn't on the internet. (The first time, Tailscale may ask you to switch HTTPS on for your account: follow the link, then press the button again.) It needs a strong password first, because the phone signs in as another device. A Cloudflare Tunnel or your own domain with a real certificate works too (add its name to `[web] allowed_hosts`).
 2. **Put it on your phone.** Pair the phone under **Remote access & phones** with the **Tailscale, secure** address (Tailscale on on the phone), or open the secure address on the phone and sign in. After scanning the pairing QR code:
    - **Android:** the phone is paired, then **Install the app** puts Craft Conductor on the home screen (or, in Chrome's menu, **⋮ → Install app** or **Add to Home screen**). If there's no such option, the QR code opened inside the camera app: open the page in Chrome first.
    - **iPhone or iPad:** the page says **Get the app first**: press **Share → Add to Home Screen**, open Craft Conductor from the Home Screen, choose **Pair with a code** and type the code the page shows. iPhones only allow notifications for apps added this way, and the Home Screen app doesn't share Safari's sign-in, which is why it's paired there. (**Just use it in Safari** pairs Safari instead.)
-3. **Turn on notifications here**, in the app, under **Craft Conductor settings → Phone app**. **Send a test** checks it works. Each device with notifications on is listed; **Remove** stops them for that device, and **Turn off** does it on the device itself.
+3. **Turn on notifications here**, in the app, under **Craft Conductor settings → Connections → Phone app**. **Send a test** checks it works. Each device with notifications on is listed; **Remove** stops them for that device, and **Turn off** does it on the device itself.
 4. **Choose what you hear about.** Under **Notify this device about**, tick what this device should get: a server crashed or wouldn't start, friends asking to join, updates, lag, backups, the playit.gg tunnel, this computer (disk space, CPU, memory), a server started (off at first) and everything else. Each device has its own choices, kept when notifications are turned off and on again.
 
 The app follows the phone's light or dark setting (unless you pick Light or Dark with the theme slider), and the phone's status bar matches.

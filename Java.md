@@ -2,6 +2,8 @@
 
 Craft Conductor downloads the right Java (Eclipse Temurin) for each Minecraft version and keeps it updated. You can force a version on this page if a modpack needs it; "auto" follows Minecraft.
 
+![Java versions](images/java.png)
+
 ← [Backups](Backups) · [Settings](Settings) →
 
 ---

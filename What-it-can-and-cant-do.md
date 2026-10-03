@@ -13,7 +13,7 @@
 - make your computer reachable from the internet on every network: friends outside your home need **port forwarding** on your router. Craft Conductor can ask the router to do it (UPnP) when the router allows it; otherwise the Help page shows how;
 - make mods work together when their authors haven't; it can only tell you and wait for updates;
 - download CurseForge mods whose authors block downloads by other apps (you download those yourself; Craft Conductor gives you the link);
-- run your server while your computer is off; it isn't a hosting service. Bedrock Edition isn't supported.
+- run your server while your computer is off; it isn't a hosting service. Bedrock players can join supported Java servers through Geyser (see Friends).
 
 [Getting started](Getting-started) →
 

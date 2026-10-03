@@ -4,6 +4,10 @@ Craft Conductor (Minecraft server manager) sets up a Minecraft server on your ow
 
 This manual is also inside Craft Conductor: open **User manual** (or **Help**) in the control panel. It comes with Craft Conductor, so it always matches the version you have and is updated with it. Craft Conductor is in beta: back up anything you can't afford to lose.
 
+Help and User manual slide over the current page. Their contents appear on the left in place of the control menu. **Close Help** or **Escape** returns to the same page and scroll position, with unsaved entries intact. On a phone, the contents appear above the help text.
+
+In the app, expand **See this screen** for current screenshots; they ship with the manual and work offline. Screenshots use example servers.
+
 ## Contents
 
 1. [What it can and can't do](What-it-can-and-cant-do)

@@ -6,7 +6,7 @@ Players online and players who have joined before, with **Op/De-op**, **Kick**, 
 
 ![Player activity](images/player-activity.png)
 
-**Asking to join:** when the whitelist is on, friends setting up with your invite can send their Minecraft name. They appear at the top of the Players page (and the Dashboard says so): **Allow** adds them to the whitelist, **Ignore** drops the request. A browser notification can tell you too (Craft Conductor settings → Notifications). Only someone with your invite can ask, and requests are limited.
+**Asking to join:** when the whitelist is on, friends setting up with your invite can send their Minecraft name. They appear at the top of the Players page (and the Dashboard says so): **Allow** adds them to the whitelist, **Ignore** drops the request. A browser notification can tell you too (Craft Conductor settings → Sounds & notifications → Notifications). Only someone with your invite can ask, and requests are limited.
 
 **Player activity** (at the bottom of the Players page): who played over the **Last 7, 30 or 90 days**, with their time played, visits and when they were last seen, and a grid of the week, one square per hour, darker when more people are usually on (your computer's time). After a few days of play it names the **quietest time** (usually nobody on, preferring the early morning) and the busiest, and **Restart every day at this time** makes that the scheduled restart (Settings → Schedule). Craft Conductor notes each visit as players join and leave (in `.craft-conductor/activity.jsonl`, kept for 90 days); nothing is sent anywhere.
 

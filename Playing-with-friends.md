@@ -2,14 +2,16 @@
 
 On the server's **Friends** page, switch on "Make a download for friends". Then:
 
+![Invites and Bedrock players](images/friends.png)
+
 1. Copy an invite link and send it (by Discord, text or email). There's a **local link** for friends on your Wi-Fi and an **internet link** for everyone else. **Post to Discord** posts it for you.
 2. Your friend clicks it, presses **Download**, and runs the file. Craft Conductor sets up their game (see the next section). Next time, the link opens their Craft Conductor directly.
 
 For power users, **Advanced: invite codes and security** shows the raw invite codes (for `craft-conductor join <code>`).
 
-**For friends outside your home:** press **Use my public IP** (or type your address under Craft Conductor settings → Sharing with friends), and forward two TCP ports on your router to this computer: the Minecraft port (25565 for the first server) and the friends' port (8766 unless you changed it).
+**For friends outside your home:** press **Use my public IP** (or type your address under Craft Conductor settings → Connections → Sharing with friends), and forward two TCP ports on your router to this computer: the Minecraft port (25565 for the first server) and the friends' port (8766 unless you changed it).
 
-- **Let Craft Conductor do it:** **Craft Conductor settings → Sharing with friends → Open the ports on my router by itself (UPnP)**. Craft Conductor asks the router to forward each server's Minecraft port and the friends' port to this computer, renews that while it runs, and takes the ports back when you switch it off or quit Craft Conductor. It shows which ports worked, your router's internet address, and warns when forwarding can't help (your provider shares one address between homes, called CGNAT, or there are two routers). **Check my setup** shows it too.
+- **Let Craft Conductor do it:** **Craft Conductor settings → Connections → Sharing with friends → Open the ports on my router by itself (UPnP)**. Craft Conductor asks the router to forward each server's Minecraft port and the friends' port to this computer, renews that while it runs, and takes the ports back when you switch it off or quit Craft Conductor. It shows which ports worked, your router's internet address, and warns when forwarding can't help (your provider shares one address between homes, called CGNAT, or there are two routers). **Check my setup** shows it too.
 - **By hand:** many routers have UPnP switched off. The Help page has pictures; every router is different, so check its manual if you get stuck.
 
 **What friends get:** the Minecraft version, mod loader and every mod that runs on players' computers (server-only mods are left out), plus the mods you add under **Mods for players**, and the memory you choose for their Minecraft. Mods that server mods need on players' computers are added by themselves (a message says which and why).
@@ -26,13 +28,15 @@ If your router or internet provider doesn't let you forward ports, [playit.gg](h
 
 1. Download playit from playit.gg, run it, and claim it in your playit.gg account (it shows a link).
 2. In playit.gg, add a **Minecraft Java** tunnel to this server's port (25565 unless you changed it). Put the address it gives you in the server's **Settings → playit.gg tunnel**.
-3. For friends' downloads (the invite) from outside, add a **TCP** tunnel to the friends' download port (8766 unless changed) and put its address, with the port, in **Craft Conductor settings → Sharing with friends → No port forwarding? Use playit.gg**. Internet invites then use it.
+3. For friends' downloads (the invite) from outside, add a **TCP** tunnel to the friends' download port (8766 unless changed) and put its address, with the port, in **Craft Conductor settings → Connections → Sharing with friends → No port forwarding? Use playit.gg**. Internet invites then use it.
 
 With a tunnel set, the Dashboard shows **playit.gg tunnel**: Craft Conductor asks the server for its status through the tunnel, the way a friend's game does, and says whether it's **working**, whether it answers with a **different server** (point the tunnel at this server's port), or can't be reached. It also says if the playit program isn't running here, and links to playit.gg's status page. Craft Conductor checks every 5 minutes and notes in the activity (and on Discord, if set up) when the tunnel stops or starts working. **Check my setup** includes it too.
 
 ### Bedrock players (phones, tablets, consoles)
 
 Friends playing Minecraft on a phone, a tablet, Windows (the Microsoft Store version) or a console can join a Fabric, Quilt, NeoForge, Paper or Purpur server through [Geyser](https://geysermc.org). On the Friends page, press **Let Bedrock players join**: Craft Conductor adds the Geyser and Floodgate mods from Modrinth and offers to install them now (the server restarts after the countdown). Bedrock players then use **Play → Servers → Add Server** with your address and the Bedrock port (19132 unless Geyser's config says otherwise), and sign in with their own Microsoft account; they don't need Java Edition.
+
+The setup checks both mods first. When a compatible Geyser build is labeled beta or alpha, it offers that build with an early-build confirmation. Accepting applies to the bridge mod and its dependencies; other mods keep their existing release policy.
 
 - For friends outside your home, also forward **UDP** port 19132 on your router (Bedrock uses UDP).
 - Xbox, PlayStation and Switch can't add servers by themselves; GeyserMC's guide shows the workarounds.
