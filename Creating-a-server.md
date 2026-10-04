@@ -31,7 +31,7 @@ The mods in these run on the server only, so friends join with plain Minecraft. 
 - **Required** mods decide which Minecraft version the server starts on; every mod holds back upgrades until it supports the new version.
 - **Test these mods** checks they work together before you create the server.
 
-**4. World.** A new world (seed, type, structures, hardcore), or **Import a world**: a singleplayer save or a world `.zip` from any Java version.
+**4. World.** A new world (seed, type, structures, hardcore), or **Import a world**: a singleplayer save or a world `.zip` from any Java version. Files in a `.zip` that would land outside the world's folder, or that Windows can't have (like `NUL` or a name with `:`), are left out, and so are links (shortcuts) in a singleplayer save; the activity log says which. A world bigger than the free disk space is refused before anything is written.
 
 **World generation & map preview** (under the new world's settings) slides open beside the form:
 

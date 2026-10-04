@@ -26,6 +26,14 @@
 
 **"Its file has a name that isn't safe to save".** The mod's author gave that build's file a name that would put it outside the mods folder, or one Windows can't use. Craft Conductor leaves it out (or waits, if the mod is required) until the author fixes it.
 
+**"The world's folder name (level-name in server.properties) must be a plain folder name".** The world folder setting points outside the server's folder (it can come with a modpack, an imported server or a backup). Pick a plain name, like `world`, under the server's Settings → World folder name.
+
+**"Left … file(s) out of …" in the activity log.** A world, modpack, server export or backup held files with names that could have been written outside their folder, or that Windows can't have (such as `NUL`, or a name with `:`). Those files were skipped and everything else was brought in. If something you need is missing, look at where the file came from.
+
+**"There isn't enough free disk space for …".** Importing, restoring or unpacking it would have filled the disk (Craft Conductor keeps 256 MB free for Minecraft to save the world). Free some space, or delete old backups or exports, and try again.
+
+**"Craft Conductor was stopped in the middle of something".** The computer turned off, or Craft Conductor was closed, during an update, a restore or a world swap. On the next start Craft Conductor put things back the way they were before (from the backup made before the update). If it says the backup couldn't be put back, free some disk space and start the server again, or pick an earlier backup on the Backups page.
+
 **The day theme stays dark.** Your browser is forcing dark mode on pages (Chrome's "Auto Dark Mode for Web Contents", or a dark-mode extension). Craft Conductor 0.8.1 and newer keep the day theme light anyway.
 
 **Windows: "The process cannot access the file because it is being used by another process".** Usually antivirus scanning a new download. Craft Conductor 0.8.2 and newer wait and retry, and show the real reason if a download fails.
