@@ -6,6 +6,8 @@
 
 ![Show why: each mod, ready or not](images/update-readiness.png)
 
+If you chose a specific Minecraft version during setup, **Settings → Minecraft version** defaults to **Stay on this version (mods still update)**. **Check now** then checks only updates for the current Minecraft version. In **Show why**, use **Check Minecraft …** to prepare an update to the selected version, including its required dependencies. Return to Updates to review and apply it. This check does not install anything or change your update setting. To follow future compatible Minecraft releases, change **Minecraft version** in Settings.
+
 Craft Conductor checks for updates by itself and applies them when it's safe:
 
 - **Mod updates** for your Minecraft version are applied at the next restart.
