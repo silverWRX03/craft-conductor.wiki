@@ -2,7 +2,7 @@
 
 **Servers** lists every server with its state, version, players and port: **Start**, **Open**, **Delete**, and **Folder** (on the server's own computer). **Import a server...** adds one exported from another computer.
 
-![Your servers](images/servers.png)
+![Your servers, and a modded single-player game](images/servers.png)
 
 Under the list: how much memory the running servers are given, out of this computer's. Starting a server that would take more than the computer can spare (keeping 1.5 GB for everything else) asks first, with **Start anyway**: servers that together are given more memory than the computer has slow right down or crash.
 

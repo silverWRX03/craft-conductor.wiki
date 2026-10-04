@@ -2,9 +2,9 @@
 
 The server's version and upgrade choices, memory (with Aikar's flags above 16 GB), port, name and Minecraft's settings.
 
-![Settings](images/settings.png)
+![A server's settings](images/settings.png)
 
-![Web map](images/web-map.png)
+![World tools and the web map](images/web-map.png)
 
 **Minecraft version:** **Newest version your mods support** (recommended: it moves up once every mod works on the next one), **Only the newest version** (waits until every mod supports the very newest), or **Stay on this version** (mods still update). **Mod builds to use:** releases only, or betas and alphas too (less stable).
 

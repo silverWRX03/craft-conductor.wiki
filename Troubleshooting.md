@@ -2,7 +2,7 @@
 
 **The server won't start or setup failed.** The message says where the failure report is (in the server folder, under `.craft-conductor/logs`). It has the error, what Craft Conductor was doing and the server's last output; Minecraft's own log is `logs/latest.log` in the server folder. If a mod is to blame, Craft Conductor names it: remove it or wait for an update.
 
-![Help with contents on the left; Close Help returns to your page](images/help.png)
+![Help, with its contents on the left](images/help.png)
 
 **"Port ... is busy."** Another program (or another server) uses that port. Pick another on the server's Settings page, or for the friends' port under Craft Conductor settings → Connections → Sharing with friends.
 

@@ -2,7 +2,7 @@
 
 On the server's **Friends** page, switch on "Make a download for friends". Then:
 
-![Invites and Bedrock players](images/friends.png)
+![Invite links on the Friends page](images/friends.png)
 
 1. Copy an invite link and send it (by Discord, text or email). There's a **local link** for friends on your Wi-Fi and an **internet link** for everyone else. **Post to Discord** posts it for you.
 2. Your friend clicks it, presses **Download**, and runs the file. Craft Conductor sets up their game (see the next section). Next time, the link opens their Craft Conductor directly.

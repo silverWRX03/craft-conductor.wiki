@@ -2,9 +2,9 @@
 
 Choose a section from the menu: **Appearance** (Language and Display), **Sounds & notifications** (Sounds, Notifications and Warnings), **Sign-in & security**, **Connections** (Remote access & phones, Phone app, Sharing with friends, CurseForge, Discord and Mod conflicts), or **About & updates**. Switching sections preserves what you typed. Settings that need saving have a Save button.
 
-![Craft Conductor settings](images/craft-conductor-settings.png)
+![Craft Conductor settings: Connections](images/craft-conductor-settings.png)
 
-![Display: size, contrast and motion](images/display.png)
+![Appearance: language, size, contrast and motion](images/display.png)
 
 - **Sign-in:** change your password or PIN. There's always one.
 - **Remote access & phones:** see above.

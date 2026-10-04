@@ -5,6 +5,10 @@
 3. The control panel opens in your browser. Read and accept the notice (what Craft Conductor does and doesn't do).
 4. Sign in with the password `PASSWORD` (in capitals). Craft Conductor asks you to choose your own right away: a password, or a 4–8 digit PIN. A PIN only works in a browser on the server's own computer. Under the boxes, **Your password needs** lists what it must have and ticks each one off as you type: a password needs 4 or more characters (and can't be `PASSWORD`), a PIN 4 to 8 digits, and both boxes must match. To use Craft Conductor from your phone or another computer, the password must be **strong**: 12 or more characters, with an uppercase letter, a lowercase letter and a special character (like ! ? # %). With remote access on, that's what the list asks for.
 
+![Signing in the first time](images/sign-in.png)
+
+![Choosing your own password](images/choose-password.png)
+
 **On a Mac:** macOS blocks apps from the internet that aren't notarized, so the first time, open **Terminal** and run:
 
 ```sh
@@ -25,6 +29,8 @@ If closing the tab would lose something that only lives in the page (an upload o
 ### The guided setup
 
 The first time you use Craft Conductor, before you have a server, a message asks whether you'd like the **guided setup**: **Guide me**, or **Skip** (it isn't asked again). Once you have a server it isn't offered. It's a checklist in a corner of the page, from making your first server to a friend joining it:
+
+![The guided setup's checklist, in a corner of the page](images/guided-setup.png)
 
 1. **Make your server**, 2. **Start it**, 3. **Join it yourself**, 4. **Let friends reach it**, 5. **Invite a friend**, 6. **A friend joined**.
 
