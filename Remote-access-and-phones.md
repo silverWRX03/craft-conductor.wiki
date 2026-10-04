@@ -1,11 +1,11 @@
 # Remote access and phones
 
-By default only the server's own computer can open the control panel. **Craft Conductor settings → Connections → Remote access & phones** (also a button on the New server page) lets other devices in:
+By default only the server's own computer can open the control panel: it listens on `127.0.0.1` (this computer only), even on a computer without a screen, until you turn on access from other devices. **Craft Conductor settings → Connections → Remote access & phones** (also a button on the New server page) lets other devices in:
 
 ![Remote access & phones](images/remote-access.png)
 
 - It needs a **strong password**: 12+ characters with an uppercase letter, a lowercase letter and a special character. PINs don't work from other devices.
-- **Pair a phone** by scanning the QR code with its camera and opening the link. The code works once, for five minutes. The phone signs in by itself afterwards, with its own key. At the **Tailscale, secure** address, the phone then offers to install the app (see The phone app); at other addresses Craft Conductor opens in the phone's browser, and the dialog says so. No secure address yet? **Set up the secure Tailscale address** is right there.
+- **Pair a phone** by scanning the QR code with its camera and opening the link. The code works once, for five minutes; **Cancel this code** stops it sooner (so does turning off access from other devices, removing every phone or changing the password). The phone signs in by itself afterwards, with its own key. At the **Tailscale, secure** address, the phone then offers to install the app (see The phone app); at other addresses Craft Conductor opens in the phone's browser, and the dialog says so. No secure address yet? **Set up the secure Tailscale address** is right there.
 - **Pair with a code:** the code is also shown under the QR code (like `ABCD-EFGH-JKLM`). On the phone's sign-in page, choose **Pair with a code** and type it. That's how an iPhone's Home Screen app is paired: it doesn't share Safari's sign-in.
 - Before making the code, choose what the device may do: **Helper** gets the everyday controls (start, stop, restart, backups, updates, players, and letting in friends who ask); **Viewer** can only look. Neither can change settings, mods or files, use the console or change the password.
 - **Co-admins:** pair the phone or computer of a friend who helps run the server the same way, as a helper or a viewer. What each device does shows in the activity with its name.

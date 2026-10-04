@@ -10,6 +10,8 @@
 
 **"That invite is from an older Craft Conductor."** Invites changed in Craft Conductor 0.9 (to HTTPS). Update Craft Conductor on the server, then send friends the new invite from the Friends page.
 
+**"This invite has expired."** The invite link's time ran out, or the server's owner stopped it. Ask them for a new link (on their Friends page: **New links**). You can still play on the server; the new link is only needed to set up or update your game.
+
 **"The server's security certificate doesn't match the invite."** Craft Conductor refused to connect because the server isn't the one the invite is for. Ask for a new invite; if it happens again, someone may be interfering with the connection (on public Wi-Fi, say).
 
 **Something's wrong and I don't know what.** Open the server's Dashboard and press **🩺 Check my setup**: it goes through the usual causes and says what to do. For friends who can't connect from outside, press **Test from the internet** there.

@@ -10,8 +10,9 @@ craft-conductor check / update     # see and apply updates
 craft-conductor backup / restore   # back up or restore a server
 craft-conductor player ...         # kick, ban/pardon, op/deop and whitelist
 craft-conductor web-password       # show or change the sign-in (--set, --pin, --reset)
-craft-conductor service install --panel   # Linux: run craft-conductor at boot
-craft-conductor self-update        # update craft-conductor itself
+craft-conductor service install --panel   # Linux: run craft-conductor at boot (this machine only;
+                                          #   add --network to open the panel to your home network)
+craft-conductor self-update        # update craft-conductor itself (--channel beta for early versions)
 ```
 
 Run `craft-conductor --help` (or `craft-conductor <command> --help`) for everything.
