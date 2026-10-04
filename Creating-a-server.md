@@ -24,7 +24,7 @@ The mods in these run on the server only, so friends join with plain Minecraft. 
 
 **3. Mods** (or plugins):
 
-- **Download mods** opens the mod browser beside the form: search Modrinth (and CurseForge, with an API key), read a mod's page on the right, tick the ones you want, and press **Add selected mods**. Mods that need other mods bring them along.
+- **Download mods** opens the mod browser beside the form: search Modrinth and CurseForge, read a mod's page on the right, tick the ones you want, and press **Add selected mods**. Mods that need other mods bring them along.
 - **Runs on** narrows Modrinth mods by where they run: server-side and both (the default for a server), server-side only, or both. Tags show where each one runs.
 - "Also show mods with only alpha/beta builds" includes less stable mods, with a warning.
 - **Local files** adds `.jar` files from your computer. **Modpacks** builds the whole server from a Modrinth modpack.
