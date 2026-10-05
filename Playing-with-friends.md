@@ -4,6 +4,8 @@ On the server's **Friends** page, switch on "Make a download for friends". Then:
 
 ![Invite links on the Friends page](images/friends.png)
 
+![Posting Java and Bedrock invites to Discord](images/discord-invite.png)
+
 1. Copy an invite link and send it (by Discord, text or email). There's a **local link** for friends on your Wi-Fi and an **internet link** for everyone else. **Post to Discord** posts it for you.
 2. Your friend clicks it, presses **Download**, and runs the file. Craft Conductor sets up their game (see the next section). Next time, the link opens their Craft Conductor directly.
 
@@ -35,6 +37,8 @@ If your router or internet provider doesn't let you forward ports, [playit.gg](h
 With a tunnel set, the Dashboard shows **playit.gg tunnel**: Craft Conductor asks the server for its status through the tunnel, the way a friend's game does, and says whether it's **working**, whether it answers with a **different server** (point the tunnel at this server's port), or can't be reached. It also says if the playit program isn't running here, and links to playit.gg's status page. Craft Conductor checks every 5 minutes and notes in the activity (and on Discord, if set up) when the tunnel stops or starts working. **Check my setup** includes it too.
 
 ### Bedrock players (phones, tablets, consoles)
+
+With Geyser enabled, **Post to Discord** also offers **Bedrock internet link** and **Bedrock local link**. Select either alongside the Java links, or post only Bedrock links. They open a page with the server address, Geyser port and instructions for adding the server in Bedrock; players don't need Craft Conductor. The internet option needs your public address and UDP port forwarding. Java and friends' download tunnels aren't used for Bedrock. Install Geyser before inviting players. Bedrock links contain the server address and port, so they do not expire or stop working when you replace the Java download links.
 
 Friends playing Minecraft on a phone, a tablet, Windows (the Microsoft Store version) or a console can join a Fabric, Quilt, NeoForge, Paper or Purpur server through [Geyser](https://geysermc.org). On the Friends page, press **Let Bedrock players join**: Craft Conductor adds the Geyser and Floodgate mods from Modrinth and offers to install them now (the server restarts after the countdown). Bedrock players then use **Play → Servers → Add Server** with your address and the Bedrock port (19132 unless Geyser's config says otherwise), and sign in with their own Microsoft account; they don't need Java Edition.
 
