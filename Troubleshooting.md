@@ -20,7 +20,11 @@
 
 **Forgot the password.** In a browser on the server's own computer, choose "Reset it to PASSWORD" on the sign-in page, or run `craft-conductor web-password --reset` there.
 
-**A CurseForge mod can't be downloaded.** Its author blocks downloads by other apps. The Updates page lists it under "Manual downloads needed" with a link: download it and upload it there; Craft Conductor checks it's the right file.
+**A CurseForge mod can't be downloaded.** Its author blocks downloads by other apps. A panel slides open with a link to the file: download it from CurseForge and drag it onto the box at the bottom of the panel (see **Mods you download by hand**); Craft Conductor checks it's the right file. The Updates page's **Manual downloads needed** card opens the panel again.
+
+**"… isn't the file CurseForge lists (its checksum is different)".** The file dropped on the manual downloads panel has the right name but isn't the version Craft Conductor needs. Use the panel's **Download ↗** link: it opens that exact file on CurseForge.
+
+**A CurseForge modpack: "the author … doesn't allow other apps to download its modpack file".** The pack's author doesn't allow it, so Craft Conductor can't build a server from it. Try another version of the pack, or another pack.
 
 **"NeoForge's download site lists only … right now".** NeoForge's own site sometimes has an incomplete list of its builds for a few hours. A new NeoForge server can't be made until NeoForge fixes it: try again later. Servers that already run NeoForge keep the NeoForge they have, and still get their mod updates.
 
