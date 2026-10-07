@@ -8,6 +8,8 @@ Go to **New server**. One step at a time:
 
 ![World generation & map preview, with landmarks](images/map-preview.png)
 
+![Mods to download by hand: a link for each, and the box to drop them on](images/manual-downloads.png)
+
 **Quick start (optional).** Ready-made starting points fill the form in for you; change anything afterwards:
 
 - **Vanilla Minecraft with friends:** Vanilla, the newest version, and a download for your friends.
