@@ -12,6 +12,7 @@ Craft Conductor checks for updates by itself and applies them when it's safe:
 
 - **Mod updates** for your Minecraft version are applied at the next restart.
 - **A new Minecraft version** is only used once every mod supports it. Until then, **Show why** lists every mod in green (ready), yellow (ready, but only with an alpha/beta build) or red (no build yet), and the loader.
+- Before an update goes in, Craft Conductor checks that its mods start together (see **Mods → Change version, and will they start?**). If they wouldn't, nothing changes and the server keeps running; fix the mod it names in **Manage Mods** and update again.
 - Before every update Craft Conductor makes a backup; if the new version doesn't start, it rolls back by itself. Players get an in-game countdown first.
 - If that backup can't be made (the disk is full, say), the update isn't done: the server keeps the version it has and is started again, and you're told why.
 - If Craft Conductor is stopped in the middle of an update (the computer turns off or crashes), the next start puts the backup back before the server runs, so it never runs half-updated, and you're told. That update isn't tried again by itself: update from this page to try it again.
