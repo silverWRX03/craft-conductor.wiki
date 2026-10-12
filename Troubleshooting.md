@@ -32,6 +32,10 @@
 
 **"Its file has a name that isn't safe to save".** The mod's author gave that build's file a name that would put it outside the mods folder, or one Windows can't use. Craft Conductor leaves it out (or waits, if the mod is required) until the author fixes it.
 
+**"This export's passwords and keys are locked".** The export was made with passwords, keys or IP addresses locked in it. Type the password Craft Conductor showed when it was made (six groups of four letters and digits, like `K7QM-2XHD-…`), or choose **Import without them**: everything else is imported, and you enter those again. **"That password isn't the one this export was locked with"** means it was mistyped, or it's another export's.
+
+**"Its passwords, keys and IP bans were locked on another computer or account".** A roll back to a backup made on another computer, or for another account (or after `.craft-conductor/backup.key` was deleted): everything else came back, and the server kept its own passwords, keys, IP bans and logs.
+
 **"That world is open in Minecraft".** Minecraft is playing that singleplayer world. In Minecraft, choose **Save and Quit to Title** (or close Minecraft), then pick the world again. (Minecraft 1.16 and newer mark an open world; for an older one, close Minecraft before copying it.)
 
 **"The world's folder name (level-name in server.properties) must be a plain folder name".** The world folder setting points outside the server's folder (it can come with a modpack, an imported server or a backup). Pick a plain name, like `world`, under the server's Settings → World folder name.
