@@ -47,7 +47,7 @@ The version and server type you pick are what the server is made on. Your mods n
 - A pack's mod that only has beta or alpha builds (common for older Minecraft versions) gets the same kind of build the pack uses.
 - Some CurseForge mods have to be downloaded by hand (see **Mods you download by hand** below).
 
-**4. World.** A new world (seed, type, structures, hardcore), or **Import a world**: a singleplayer save or a world `.zip` from any Java version. Files in a `.zip` that would land outside the world's folder, or that Windows can't have (like `NUL` or a name with `:`), are left out, and so are links (shortcuts) in a singleplayer save; the activity log says which. A world bigger than the free disk space is refused before anything is written.
+**4. World.** A new world (seed, type, structures, hardcore), or **Import a world**: a singleplayer save or a world `.zip` from any Java version. Files in a `.zip` that would land outside the world's folder, or that Windows can't have (like `NUL` or a name with `:`), are left out, and so are links (shortcuts) in a singleplayer save; the activity log says which. A world bigger than the free disk space is refused before anything is written. A singleplayer world that's open in Minecraft is refused too, until you choose **Save and Quit to Title** there (or close Minecraft): a copy made while the game saves could catch the world half-written.
 
 **World generation & map preview** (under the new world's settings) slides open beside the form:
 

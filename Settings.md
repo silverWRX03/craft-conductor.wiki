@@ -15,7 +15,7 @@ Nothing changes until you press **Save settings**. It stays at the bottom of the
 - **CPU cores it may use:** **All** (the default), or a number: the server then only uses that many of the computer's cores, leaving the others for other servers and everything else. Not on Macs (macOS doesn't allow it).
 - **Lower priority:** the computer serves this server after everything else when it's busy. Good for a server friends use now and then, next to your main one.
 
-**Schedule:** restart the server and make backups at set times: **Every day at…**, **Every week on…**, **Every few hours** (backups), or **Custom (cron)** for anything else (five parts: minute, hour, day of the month, month, day of the week; for example `30 5 * * 1-5` is 5:30 on weekdays). Times are this computer's; the next run is shown. A scheduled restart gives players the in-game countdown first, and **Skip a scheduled restart while players are online** leaves them be. The same settings are `[schedule]` in `craft-conductor.toml`.
+**Schedule:** restart the server and make backups at set times: **Every day at…**, **Every week on…**, **Every few hours** (backups), or **Custom (cron)** for anything else (five parts: minute, hour, day of the month, month, day of the week; for example `30 5 * * 1-5` is 5:30 on weekdays). Times are this computer's; the next run is shown. A scheduled restart gives players the in-game countdown first, and **Skip a scheduled restart while players are online** leaves them be. A backup and a restart at the same time both happen, the backup first; one that comes while Craft Conductor is busy (an update, a long backup) happens as soon as that's done. The same settings are `[schedule]` in `craft-conductor.toml`.
 
 **Backup copies:** see Backups.
 
@@ -25,7 +25,9 @@ Nothing changes until you press **Save settings**. It stays at the bottom of the
 
 - **Game rules:** keep inventory, the day and weather cycle, mob griefing, fire spread, phantoms, how many players must sleep, and more, each with what it does. **Another game rule** sets any rule by name, for power users.
 - **World border:** keep the world to a size (blocks wide) around a centre, so it stays manageable and players can find each other.
-- **Pre-generate terrain:** making new terrain is the heaviest thing a server does; generating it ahead of time avoids lag spikes when people explore. It uses the free **Chunky** mod: **Add Chunky** installs it, then pick a radius and **Start** (with **Pause**, **Continue** and **Cancel**) and watch the progress. **Export server** saves everything (worlds, mods, configs, settings, player lists, and optionally backups) in one `.zip` to move to another computer: install Craft Conductor there, then **Servers → Import a server...**.
+- **Pre-generate terrain:** making new terrain is the heaviest thing a server does; generating it ahead of time avoids lag spikes when people explore. It uses the free **Chunky** mod: **Add Chunky** installs it, then pick a radius and **Start** (with **Pause**, **Continue** and **Cancel**) and watch the progress.
+
+**Move to another computer:** **Export server** saves everything (worlds, mods, configs, settings, player lists, and optionally backups) in one `.zip`: install Craft Conductor there, then **Servers → Import a server...**. The server's Discord webhook URL and CurseForge key are left out (anyone with the file could use them): Craft Conductor says so after the import, and you enter them again there, the webhook on the server's **Settings** and the key under **Craft Conductor settings → Connections → CurseForge**.
 
 ← [Java](Java) · [Playing with friends](Playing-with-friends) →
 

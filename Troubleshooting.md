@@ -6,6 +6,8 @@
 
 **"Port ... is busy."** Another program (or another server) uses that port. Pick another on the server's Settings page, or for the friends' port under Craft Conductor settings → Connections → Sharing with friends.
 
+**The control panel is on another port (like 8767).** When another program uses the control panel's usual port (8765), or Windows keeps it for itself (it sets some ports aside for Hyper-V and WSL), Craft Conductor uses the next free port that time, says so in its window, and opens that address; opening Craft Conductor again goes there too. A phone set up through Tailscale only reaches the usual port: close the other program, or restart the computer, and the next start is back on 8765. If you chose the port yourself (`craft-conductor start --web-port …`), it's kept, and Craft Conductor says when it can't use it ("couldn't use port …") instead of moving.
+
 **Friends can't connect from outside.** Check both ports are forwarded to this computer's local address, that you pressed **Use my public IP** again (home addresses change), and that your internet provider allows it (some don't; Tailscale or a VPN works then).
 
 **"That invite is from an older Craft Conductor."** Invites changed in Craft Conductor 0.9 (to HTTPS). Update Craft Conductor on the server, then send friends the new invite from the Friends page.
@@ -29,6 +31,8 @@
 **"NeoForge's download site lists only … right now".** NeoForge's own site sometimes has an incomplete list of its builds for a few hours. A new NeoForge server can't be made until NeoForge fixes it: try again later. Servers that already run NeoForge keep the NeoForge they have, and still get their mod updates.
 
 **"Its file has a name that isn't safe to save".** The mod's author gave that build's file a name that would put it outside the mods folder, or one Windows can't use. Craft Conductor leaves it out (or waits, if the mod is required) until the author fixes it.
+
+**"That world is open in Minecraft".** Minecraft is playing that singleplayer world. In Minecraft, choose **Save and Quit to Title** (or close Minecraft), then pick the world again. (Minecraft 1.16 and newer mark an open world; for an older one, close Minecraft before copying it.)
 
 **"The world's folder name (level-name in server.properties) must be a plain folder name".** The world folder setting points outside the server's folder (it can come with a modpack, an imported server or a backup). Pick a plain name, like `world`, under the server's Settings → World folder name.
 
