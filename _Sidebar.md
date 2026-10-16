@@ -19,6 +19,7 @@
 - [Playing with friends](Playing-with-friends)
 - [Joining a friend's server](Joining-a-friends-server)
 - [Remote access and phones](Remote-access-and-phones)
+- [People and what they may do](People-and-what-they-may-do)
 - [Craft Conductor settings](Craft-Conductor-settings)
 - [Troubleshooting](Troubleshooting)
 - [Getting help](Getting-help)

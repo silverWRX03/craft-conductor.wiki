@@ -26,9 +26,10 @@ Help shows a picture of the screen with each topic, and in the User manual, **Se
 14. [Playing with friends](Playing-with-friends)
 15. [Joining a friend's server](Joining-a-friends-server)
 16. [Remote access and phones](Remote-access-and-phones)
-17. [Craft Conductor settings](Craft-Conductor-settings)
-18. [Troubleshooting](Troubleshooting)
-19. [Getting help](Getting-help)
+17. [People and what they may do](People-and-what-they-may-do)
+18. [Craft Conductor settings](Craft-Conductor-settings)
+19. [Troubleshooting](Troubleshooting)
+20. [Getting help](Getting-help)
 
 **Power users:** the command line, `craft-conductor.toml`, running it as a service and more: see [Power users](Power-Users).
 
