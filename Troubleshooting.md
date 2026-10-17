@@ -20,7 +20,7 @@
 
 **I closed the browser tab.** Craft Conductor and your servers are still running. Open Craft Conductor again from its icon (or go to the same address in your browser): you're back where you were, and a server being created shows **See progress** on the Servers page.
 
-**Forgot the password.** In a browser on the server's own computer, choose "Reset it to PASSWORD" on the sign-in page, or run `craft-conductor web-password --reset` there.
+**Forgot the password.** In a browser on the server's own computer, choose "Reset it to PASSWORD" on the sign-in page and type the code from the file it names (`craft-conductor-reset-code.txt` in Craft Conductor's folder), or run `craft-conductor web-password --reset` there. "This only works in a browser on the server's own computer" in that browser? Something passed the connection on (a tunnel's program, or a browser running as another account): use the command instead.
 
 **A CurseForge mod can't be downloaded.** Its author blocks downloads by other apps. A panel slides open with a link to the file: download it from CurseForge and drag it onto the box at the bottom of the panel (see **Mods you download by hand**); Craft Conductor checks it's the right file. The Updates page's **Manual downloads needed** card opens the panel again.
 

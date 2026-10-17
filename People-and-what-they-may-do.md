@@ -52,7 +52,7 @@ Some always stay yours, whatever you tick: the setup check (**Check my setup**) 
 
 **What they see:** the menu has only the pages they can use, and the server list only their servers, without folders. Buttons they can't use are left out; Craft Conductor's server checks every request anyway, so a link or an old page can't do more. A server they weren't given looks the same as one that doesn't exist. Their **Craft Conductor settings** has **Your account** (change their password, add fingerprint or face sign-in, see their paired phones), the appearance and sound settings, and phone notifications, which only tell them about their servers.
 
-**If you forget your own password,** **Reset it to PASSWORD** on the server's own computer (or `craft-conductor web-password --reset`) signs everyone out, phones too, and links and pairing codes not used yet stop working. The people you invited keep their accounts and sign in again with their own passwords. Changing your own password signs out only your own sessions.
+**If you forget your own password,** **Reset it to PASSWORD** on the server's own computer (or `craft-conductor web-password --reset`) signs everyone out (on the sign-in page it asks for a code it writes to a file in Craft Conductor's folder, `craft-conductor-reset-code.txt`: open the file and type the code, which works once, for 10 minutes), phones too, and links and pairing codes not used yet stop working. The people you invited keep their accounts and sign in again with their own passwords. Changing your own password signs out only your own sessions.
 
 ← [Remote access and phones](Remote-access-and-phones) · [Craft Conductor settings](Craft-Conductor-settings) →
 
