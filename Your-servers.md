@@ -1,8 +1,10 @@
 # Your servers
 
-**Servers** lists every server with its state, version, players and port: **Start**, **Open**, **Delete**, and **Folder** (on the server's own computer). **Import a server...** adds one exported from another computer. If a server with the same name is already here, the imported one is named "Name (2)" (then (3), and so on) so the two cards can't be mixed up; rename it in Settings if you like. When an import is refused (for example, not enough free disk space), the reason stays in a red notice above the list until you press **Dismiss**.
+**Servers** lists every server with its state, version, players and port: **Start**, **Open**, **Delete**, and **Folder** (on the server's own computer). **Import a server...** adds one exported from another computer: it lists the exports in the exports folder (copy the export from the other computer there), each with **Import**, so nothing has to be uploaded; **Another file…** picks one from anywhere else. If a server with the same name is already here, the imported one is named "Name (2)" (then (3), and so on) so the two cards can't be mixed up; rename it in Settings if you like. When an import is refused (for example, not enough free disk space), the reason stays in a red notice above the list until you press **Dismiss**.
 
 ![Your servers, and a modded single-player game](images/servers.png)
+
+![Import a server…: the exports in the exports folder](images/import-list.png)
 
 Under the list: how much memory the running servers are given, out of this computer's. Starting a server that would take more than the computer can spare (keeping 1.5 GB for everything else) asks first, with **Start anyway**: servers that together are given more memory than the computer has slow right down or crash.
 

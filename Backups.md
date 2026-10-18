@@ -1,6 +1,6 @@
 # Backups
 
-**Create backup** saves the server as a `.tar.gz`, even while it runs: what **Backup settings** (on this page) say backups hold. Craft Conductor also backs up before every update. The newest 10 are kept (**Backups to keep**).
+**Create backup** saves the server as a `.tar.gz`, even while it runs: what **Backup settings** (on this page) say backups hold. Backups go in the server's own `backups` folder, or, when you chose a folder for backups (**Craft Conductor settings → Folders**), in a folder named after the server there. Craft Conductor also backs up before every update. The newest 10 are kept (**Backups to keep**).
 
 ![Backups, each checked, with what changed since the one before](images/backups.png)
 

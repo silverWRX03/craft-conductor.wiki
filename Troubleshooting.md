@@ -22,7 +22,7 @@
 
 **Forgot the password.** In a browser on the server's own computer, choose "Reset it to PASSWORD" on the sign-in page and type the code from the file it names (`craft-conductor-reset-code.txt` in Craft Conductor's folder), or run `craft-conductor web-password --reset` there. "This only works in a browser on the server's own computer" in that browser? Something passed the connection on (a tunnel's program, or a browser running as another account): use the command instead.
 
-**A CurseForge mod can't be downloaded.** Its author blocks downloads by other apps. A panel slides open with a link to the file: download it from CurseForge and drag it onto the box at the bottom of the panel (see **Mods you download by hand**); Craft Conductor checks it's the right file. The Updates page's **Manual downloads needed** card opens the panel again.
+**A CurseForge mod can't be downloaded.** Its author blocks downloads by other apps. A panel slides open with a link to the file: download it from CurseForge and drag it onto the box at the bottom of the panel, or let Craft Conductor find it in your Downloads folder (see **Mods you download by hand**); Craft Conductor checks it's the right file. The Updates page's **Manual downloads needed** card opens the panel again.
 
 **"… isn't the file CurseForge lists (its checksum is different)".** The file dropped on the manual downloads panel has the right name but isn't the version Craft Conductor needs. Use the panel's **Download ↗** link: it opens that exact file on CurseForge.
 
