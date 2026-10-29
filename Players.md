@@ -1,6 +1,6 @@
 # Players
 
-Players online and players who have joined before, with **Op/De-op**, **Kick**, **Ban/Pardon** and **Whitelist** (the Dashboard's **Connected Players** card has the quick versions of these). The **Whitelist** card turns it on (only listed players can join) or off. **Add or manage a player** works for people who haven't joined yet.
+Players online and players who have joined before, with **Op/De-op**, **Kick**, **Ban/Pardon** and **Whitelist** (the Dashboard's **Connected Players** card has the quick versions of these). The **Whitelist** card turns it on (only listed players can join) or off. **Add or manage a player** works for people who haven't joined yet. On a server where Bedrock players can join (Geyser and Floodgate), a Bedrock player's name is a dot (.) and their Xbox gamertag.
 
 ![The Players page](images/players.png)
 
