@@ -62,7 +62,7 @@ Everything in Craft Conductor works with the keyboard and a screen reader (NVDA,
 - A window that opens (a question, Check my setup, a mod's config files…) keeps **Tab** inside it until it closes. **Escape** closes it (the same as its Close or Cancel button), and the keyboard goes back to where you were.
 - In the config file editor, **Tab** indents. To leave the editor, press **Escape**, then **Tab**. **Ctrl+S** saves.
 - On the map preview, the arrow keys move the map, and **+** and **-** zoom.
-- Messages (Saved, errors, a server starting or stopping) are read out by screen readers as they appear.
+- Messages (Saved, errors, a server starting or stopping) are read out by screen readers as they appear. The server console isn't read out by itself (a busy server would drown out everything else): move into it to read it, like any other part of the page.
 
 ← [People and what they may do](People-and-what-they-may-do) · [Troubleshooting](Troubleshooting) →
 
