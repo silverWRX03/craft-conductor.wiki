@@ -1,6 +1,6 @@
 # Playing with friends
 
-On the server's **Friends** page, switch on "Make a download for friends". Then:
+On the server's **Friends** page:
 
 ![Friends outside your home: playit.gg, step by step](images/friends-outside.png)
 
@@ -21,7 +21,7 @@ For power users, **Advanced: invite codes and security** shows the raw invite co
 
 **Mods for players** land on the right side. A mod that only runs on players' computers (a minimap, say) stays in the friends' download. A mod that runs on both sides (a recipe viewer, for example) is also added to the server's own mods, with the mods it needs, resolved the same way as any server mod: a message says "X also runs on the server, so it was added there too, with Y", and the list marks it **also on the server**. If the server has no build of it for its Minecraft version, the message says why, and players still get it. When you **Remove** one from the list, Craft Conductor asks whether to remove it from the server too (**Cancel** keeps it there). If you remove it from the server, it then asks about the mods it needed there that are also in your friends' mods (**Cancel** keeps them for friends).
 
-It works the other way too. A Modrinth mod you add to the server with the mod browser (or tick under **World generation & map preview** on New server) that runs on both sides goes in your friends' mods as well, with the mods it needs that also run on both sides: a message says "X also runs on players' computers, so it was added to your friends' mods too, with Y". It's added even while the friends' download is off (the message says so), so it's there when you switch it on. When you **Remove** such a mod from the server, Craft Conductor asks in one question whether to remove it, and the mods that went with it, from your friends' mods too (**Cancel** keeps them for friends). CurseForge doesn't say where its mods run, so CurseForge mods aren't added this way.
+It works the other way too. A Modrinth mod you add to the server with the mod browser (or tick under **World generation & map preview** on New server) that runs on both sides goes in your friends' mods as well, with the mods it needs that also run on both sides: a message says "X also runs on players' computers, so it was added to your friends' mods too, with Y". When you **Remove** such a mod from the server, Craft Conductor asks in one question whether to remove it, and the mods that went with it, from your friends' mods too (**Cancel** keeps them for friends). CurseForge doesn't say where its mods run, so CurseForge mods aren't added this way.
 
 **How long links work.** Invite links are made to be shared (in a Discord channel, say), so they aren't single-use: everyone with the link can use it. Instead, a link stops working by itself after the time picked under **Links work for**: 1 day, 3 days (the usual: a weekend, Friday to Sunday) or 7 days, the most, because the download port is open while a link works. Links made with Craft Conductor 0.28 or earlier to work longer (30 days, or **Until I make new ones**) stopped when it was updated: make new ones. The page shows when the links stop, and **Post to Discord** says it in the message. Changing it starts the time again from now, and new links use it too. **Stop these links** stops them at once; **New links** makes new ones, and the old ones stop working. Once a link has stopped, nobody can set up with it any more; friends who already set up keep playing, but need a new link to update their game. Want only the people you know to play? Keep the whitelist on: a link lets friends download the setup and **ask to be let in**, and you decide.
 
@@ -31,7 +31,7 @@ It works the other way too. A Modrinth mod you add to the server with the mod br
 
 At the top of a server's **Friends** page (and in **New server**'s Friends step, and for every server in **Craft Conductor settings → Connections → Sharing with friends**), pick how friends who aren't on your Wi-Fi join:
 
-- **playit.gg (recommended)**, chosen at first: nothing is opened on your router. Friends join through an address playit.gg gives you. Free for Minecraft Java and Bedrock.
+- **playit.gg**, chosen at first: nothing is opened on your router. Friends join through an address playit.gg gives you. Free for Minecraft Java and Bedrock.
 - **Open a port on my router**: friends join with your home's internet address, through a port forwarded on your router. On **New server**, Craft Conductor picks a port for it (not 25565, the one programs that look for servers try first) unless you typed one in yourself: a port you typed stays, unless it's 25565.
 - **Only friends at home**: only people on this computer's Wi-Fi or network can join.
 
