@@ -21,6 +21,7 @@
 - [Remote access and phones](Remote-access-and-phones)
 - [People and what they may do](People-and-what-they-may-do)
 - [Craft Conductor settings](Craft-Conductor-settings)
+- [Removing Craft Conductor](Removing-Craft-Conductor)
 - [Troubleshooting](Troubleshooting)
 - [Getting help](Getting-help)
 

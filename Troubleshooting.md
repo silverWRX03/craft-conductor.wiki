@@ -50,7 +50,7 @@
 
 **Windows: "The process cannot access the file because it is being used by another process".** Usually antivirus scanning a new download. Craft Conductor 0.8.2 and newer wait and retry, and show the real reason if a download fails.
 
-← [Craft Conductor settings](Craft-Conductor-settings) · [Getting help](Getting-help) →
+← [Removing Craft Conductor](Removing-Craft-Conductor) · [Getting help](Getting-help) →
 
 ---
 _This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

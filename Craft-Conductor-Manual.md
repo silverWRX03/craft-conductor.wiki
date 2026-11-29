@@ -28,8 +28,9 @@ Help shows a picture of the screen with each topic, and in the User manual, **Se
 16. [Remote access and phones](Remote-access-and-phones)
 17. [People and what they may do](People-and-what-they-may-do)
 18. [Craft Conductor settings](Craft-Conductor-settings)
-19. [Troubleshooting](Troubleshooting)
-20. [Getting help](Getting-help)
+19. [Removing Craft Conductor](Removing-Craft-Conductor)
+20. [Troubleshooting](Troubleshooting)
+21. [Getting help](Getting-help)
 
 **Power users:** the command line, `craft-conductor.toml`, running it as a service and more: see [Power users](Power-Users).
 
