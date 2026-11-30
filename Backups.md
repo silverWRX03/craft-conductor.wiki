@@ -13,11 +13,11 @@ Each backup is a **snapshot** of the whole server: besides the files, Craft Cond
 - **Can be restored:** each backup is read back right after it's made (every file, and the world's `level.dat`), and marked **✓ checked**, or says what's wrong with it (a message tells you too). **Check** reads an older one.
 - **Put back an area…** (under **Restore…**, with the server stopped) undoes damage in one place, like griefing or a creeper crater, and keeps everything else in the world as it is now. Type two opposite corners (the x and z numbers F3 shows in the game) and pick the Overworld, the Nether or the End. The chunks there go back to how they were in that backup: blocks, chests, animals and villagers; players' inventories don't change. Craft Conductor backs up the world first, so you can undo it.
 
-To back up by itself, set **Make a backup** under Settings → Schedule. To keep backups safe from a broken disk, set **Also copy every backup to** under Backup settings: a USB drive, or a folder OneDrive, Dropbox or Google Drive syncs. Each backup is copied there too, in a folder named after the server, keeping the newest few. (Two servers whose folders have the same name, added from different places, each get their own: `Survival` and `Survival-2`.) If the drive isn't plugged in, the backup is still made and the copy is skipped.
+To back up by itself, set **Scheduled backups** on the Schedule page. To keep backups safe from a broken disk, set **Also copy every backup to** under Backup settings: a USB drive, or a folder OneDrive, Dropbox or Google Drive syncs. Each backup is copied there too, in a folder named after the server, keeping the newest few. (Two servers whose folders have the same name, added from different places, each get their own: `Survival` and `Survival-2`.) If the drive isn't plugged in, the backup is still made and the copy is skipped.
 
 **Moving the server to a different PC?** Backups are for this computer. Use **Export server…** (at the bottom of this page, or Settings → Move to another computer): it puts the server in one file, and you pick what goes in.
 
-← [Updates](Updates) · [Java](Java) →
+← [Schedule](Schedule) · [Java](Java) →
 
 ---
 _This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

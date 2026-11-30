@@ -24,7 +24,7 @@ Craft Conductor checks for updates by itself and applies them when it's safe:
 
 **Modpack:** a server made from a modpack (from this version of Craft Conductor on) remembers which pack and version it came from. **Look for a new version of the pack** lists the pack's newer versions for this server's Minecraft or a newer one (a version only for an older Minecraft isn't offered, and the card says how many: opening a world in an older Minecraft can damage it, so make a new server from that version instead); pick one and **See what changes** says which mods it adds, takes off or moves to new files, whether Minecraft or the loader's build changes (the server's loader stays at the pack's build), and what it leaves as you chose: a pack mod you removed stays removed, one you held at another build (**Change version**) stays there, and mods you added yourself are left alone. The friends' download follows the pack's mods for players the same way. **Update the pack** then updates the server like any update (a backup first, the countdown, a test start): the pack's new config files and scripts go in too, except the ones you changed since the pack put them there (they're kept, and the message says which). If the new version can't be installed or doesn't start, everything is put back as it was, `craft-conductor.toml` included.
 
-← [Mods](Mods) · [Backups](Backups) →
+← [Mods](Mods) · [Schedule](Schedule) →
 
 ---
 _This page is the user manual that comes with Craft Conductor (Help → User manual in the app). It's made from [manual.md](https://github.com/silverWRX03/craft-conductor/blob/main/src/craft_conductor/webui/manual.md): change it there, not here._

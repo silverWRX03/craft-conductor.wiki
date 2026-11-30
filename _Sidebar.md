@@ -13,6 +13,7 @@
 - [Players](Players)
 - [Mods](Mods)
 - [Updates](Updates)
+- [Schedule](Schedule)
 - [Backups](Backups)
 - [Java](Java)
 - [Settings](Settings)
