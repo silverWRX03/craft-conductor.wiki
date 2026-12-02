@@ -2,11 +2,17 @@
 
 Craft Conductor (Minecraft server manager) sets up a Minecraft server on your own computer, keeps it running, keeps it and its mods up to date, and gets your friends' games ready to join. Everything happens in the **control panel**, a page in your web browser.
 
-This manual is also inside Craft Conductor: open **User manual** (or **Help**) in the control panel. It comes with Craft Conductor, so it always matches the version you have and is updated with it. Craft Conductor is in beta: back up anything you can't afford to lose.
+This manual is also inside Craft Conductor, and always matches the version you have. Craft Conductor is in beta: back up anything you can't afford to lose.
 
-Help and User manual slide over the current page. Their contents appear on the left in place of the control menu. **Close Help** or **Escape** returns to the same page and scroll position, with unsaved entries intact. On a phone, the contents appear above the help text.
+#### Help while you work
 
-Help shows a picture of the screen with each topic, and in the User manual, **See this screen** under a heading opens its pictures; press a picture to see it full size. They come with Craft Conductor, so they work offline, and they show example servers.
+- **Help** at the top of every page, or **F1**, opens this manual's section for the page you're on. It opens beside the page, so you can read and work at the same time.
+- **Contents** in it shows any other section. **Open the full manual** shows the whole manual.
+- **›** folds it to a strip at the side; **‹** opens it again. **✕**, **Escape** or **Help** again closes it.
+- On a phone it fills the screen: **Close** goes back to the page.
+- The pictures give you a rough look at each screen. Press one to see it full size. They show example servers.
+
+**Help** and **User manual** in the menu open the help topics and the whole manual over the page. **Close Help** or **Escape** goes back to the same place, with anything you typed still there.
 
 ## Contents
 

@@ -13,7 +13,7 @@ A friends' invite link (the one on a server's Friends page, for joining and down
 1. Press **Invite someone**, and type their name (it's shown to you, and in each server's activity next to what they do).
 2. Tick each **server** they may use, and pick a **role** for it. A new person starts as a **Viewer**. Under the role, a line says what it allows.
 3. For something in between, open **Customize permissions** and tick what they may do, grouped like the pages (Status, Players, Power, Backups, Updates, Console, Settings, Mods, Launch, Files, Danger). The role then says **Custom**.
-4. Pick **the address in the link** (one they can reach), and press **Make the invite link**. Send them the link (or let them scan the QR code) privately, not in a group chat.
+4. Pick the address in the link (one they can reach), and press **Make the invite link**. Send them the link (or let them scan the QR code) privately, not in a group chat.
 
 The link works **once, for 24 hours**: whoever opens it first chooses the sign-in. It opens a page that says **Welcome**, where they choose a username and a strong password and press **Create my sign-in**. Opening the link only looks: it isn't used up until they press the button. Next time, on the sign-in page, they press **Invited? Sign in with your username**, and the page remembers that on their device.
 
