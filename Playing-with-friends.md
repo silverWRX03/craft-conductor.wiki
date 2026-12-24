@@ -34,7 +34,10 @@ For friends outside your home, first choose how they get in, at the top of the p
 - The Minecraft version, the server type and every mod that runs on players' computers (mods only the server runs are left out).
 - The mods tagged **Players** on the Mods page, and the memory you choose for their Minecraft.
 - For a server made from a modpack: the pack's own files too (configs, scripts, resource packs). A friend's own `options.txt` is kept.
+- A link to each mod they have to download themselves: a CurseForge mod whose author wants that, or a modpack's mod from GitHub or GitLab. **What friends get** names them.
 - Mods that the server's mods need on players' computers are added by themselves (a message says which and why).
+- One copy of each mod. When the server has a mod from CurseForge, friends get that one, also when another mod or a shader they add asks for it on Modrinth.
+- Not a new mod whose update was undone because the server didn't start with it: **What friends get** names it. Friends get it once the server runs it.
 
 **What friends get** counts them ("9 mods: 7 Both, 2 Players"). **Edit on Mods page** opens the one mod list, where you add and remove mods and choose where each goes:
 
