@@ -16,6 +16,8 @@ craft-conductor self-update        # update craft-conductor itself (--channel be
 craft-conductor uninstall          # remove Craft Conductor from this computer: shows what happens; --yes does it
 ```
 
+`craft-conductor run`, in a server's folder, runs only that server. With its control panel switched off and no running hours set, it ends when the server is stopped with `stop` in its console or `/stop` in the game: nothing would be left that could start it again.
+
 Run `craft-conductor --help` (or `craft-conductor <command> --help`) for everything.
 
 ---

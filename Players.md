@@ -1,6 +1,6 @@
 # Players
 
-Players online and players who have joined before: press a player to show **Kick**, **Op/De-op**, **Whitelist**, **Ban/Pardon** and **Ban IP** (press again, or Escape, to close them; the Dashboard's **Connected Players** card has the quick versions of these). **Search players** at the top narrows every list on the page to the names (and banned IP addresses) that match. The **Whitelist** card turns it on (only listed players can join) or off. **Add or manage a player** works for people who haven't joined yet. On a server where Bedrock players can join (Geyser and Floodgate), a Bedrock player's name is a dot (.) and their Xbox gamertag.
+Players online and players who have joined before: press a player to show **Kick**, **Op/De-op**, **Whitelist**, **Ban/Pardon** and **Ban IP** (press again, or Escape, to close them; the Dashboard's **Connected Players** card has the quick versions of these). **Search players** at the top narrows every list on the page to the names (and banned IP addresses) that match. The **Whitelist** card turns it on (only listed players can join) or off. **Add or manage a player** works for people who haven't joined yet. On a server where Bedrock players can join (Geyser and Floodgate), a Bedrock player's name is a dot (.) and their Xbox gamertag. While a server's Minecraft is **still running from before** (see Troubleshooting), the page can't show who's on, and nothing on it can be changed until that one has stopped.
 
 ![The Players page](images/players.png)
 
